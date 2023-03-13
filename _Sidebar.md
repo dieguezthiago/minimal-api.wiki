@@ -1,1 +1,1 @@
-sidebar
+My sidebar
